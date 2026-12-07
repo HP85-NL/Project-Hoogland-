@@ -308,7 +308,7 @@ jupyter notebook hoogland.ipynb
 | Document | Description |
 |----------|-------------|
 | [Week 1–2 Progress Report](Hoogland_Week1_Week2_Progress_Report.pdf) | Situation, decisions, methodology, and rationale for the data warehouse build |
-| [Final Report](Hoogland_Final_Report.pdf) | Full write-up with dashboards and all six hypotheses. *Note: the PDF still shows the withdrawn €116M, €53.6M and "margin destroyed" figures; the figures in this README are the current ones.* |
+| [Final Report](Hoogland_Final_Report.pdf) | Full write-up with dashboards and all six hypotheses. *Corrected December 2026: a correction note on page 1 explains the withdrawn €116M, €53.6M and "margin destroyed" figures, which are corrected or marked in the text.* |
 
 ---
 
