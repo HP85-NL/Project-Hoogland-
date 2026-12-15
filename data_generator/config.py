@@ -9,7 +9,7 @@ References:
 - INretail Detailhandel Sport benchmarks (2024 publications)
 - CBS Detailhandel turnover indices for sportartikelen
 - KNMI long-term temperature averages by region
-- Bever / AS Adventure publicly known store footprint
+- Publicly known store networks of Dutch outdoor retailers
 """
 
 from datetime import date
@@ -28,9 +28,9 @@ ECOM_REVENUE_SHARE = 0.27  # 27% of revenue online, realistic for NL outdoor spe
 LOYALTY_REVENUE_SHARE = 0.45  # 45% of revenue attached to loyalty member
 
 # ============================================================================
-# STORE FOOTPRINT — 55 stores across NL
+# STORE FOOTPRINT — 54 stores across NL + 1 web shop (virtual store)
 # ============================================================================
-# Mirrors Bever's actual footprint pattern: dense in Randstad, spread to regions,
+# Fictional store network, typical for Dutch retail: dense in Randstad, spread to regions,
 # 2-3 outlet locations. Each tuple: (city, region, archetype, sqm, opening_year)
 
 STORES = [
