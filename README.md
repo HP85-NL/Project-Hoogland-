@@ -18,12 +18,12 @@
 
 ## Business Context
 
-Hoogland is a fictional Dutch outdoor retailer modelled on the A.S.Advanture/ Decathlon archetype. 55 stores across the Netherlands, €379M net revenue for two fiscal years, 80K loyalty members, 620 SKUs, and two years of transactional data (2024–2025).
+Hoogland is a fictional Dutch outdoor retailer modelled on the A.S.Advanture/ Decathlon archetype. 54 stores across the Netherlands and a web shop, €379M net revenue for two fiscal years, 80K loyalty members, 620 SKUs, and two years of transactional data (2024–2025).
 
 The problem is not the topline, it's what's hiding underneath it. Revenue has grown year on year, but management treats that growth as proof of health. It isn't. Beneath the surface, three structural issues are compounding unchecked:
 Margin leakage without accountability. The promotional calendar runs continuously: uitverkoop, Black Friday, seasonal campaigns - but nobody measures whether these promotions create net value or simply shift demand forward at a lower margin. Revenue goes up; profitability goes down. The business celebrates the first number and ignores the second.
 
-Capital trapped in the wrong places. The product catalogue has expanded over time, but nobody has asked which SKUs actually earn their shelf space. Slow-moving inventory accumulates across 55 stores, tying up working capital that could be reinvested in proven performers. Meanwhile, high-performing stores are under-allocated relative to their potential, while underperformers consume disproportionate resources. No diagnostic infrastructure. Data sits in disconnected CSV files such as sales, inventory, customers, weather, campaigns - with no governed warehouse connecting them. There is no single source of truth. Leadership decisions are based on topline revenue reports and gut feel, because nobody has built the analytical layer that answers: Which promotion actually made money? Which store deserves more investment? Where is capital being wasted?
+Capital trapped in the wrong places. The product catalogue has expanded over time, but nobody has asked which SKUs actually earn their shelf space. Slow-moving inventory accumulates across 54 stores, tying up working capital that could be reinvested in proven performers. Meanwhile, high-performing stores are under-allocated relative to their potential, while underperformers consume disproportionate resources. No diagnostic infrastructure. Data sits in disconnected CSV files such as sales, inventory, customers, weather, campaigns - with no governed warehouse connecting them. There is no single source of truth. Leadership decisions are based on topline revenue reports and gut feel, because nobody has built the analytical layer that answers: Which promotion actually made money? Which store deserves more investment? Where is capital being wasted?
 
 This project was built to close that gap: a governed data warehouse, an interactive BI layer, and a statistically validated hypothesis portfolio that quantifies every finding in euros.
 
@@ -118,7 +118,7 @@ Five KPI cards (net revenue, margin %, avg basket, transactions, store count), T
 ### P2: Store Performance
 <p align="center"><img src="screenshot/Store%20Performance.png" alt="Store Performance dashboard" width="90%" /></p>
 
-Revenue-per-sqm benchmarking across 55 stores. Shows the 25 stores below their store-type median sales per m² (estimated €7.1M a year revenue opportunity), by region and archetype.
+Revenue-per-sqm benchmarking across 54 physical stores. Shows the 25 stores below their store-type median sales per m² (estimated €7.1M a year revenue opportunity), by region and archetype.
 
 ### P3: Promo Effectiveness
 <p align="center"><img src="screenshot/Promo%20Effective.png" alt="Promo Effectiveness dashboard" width="90%" /></p>
@@ -259,7 +259,7 @@ These totals were reconciled between raw CSVs, dbt models, and Power BI as a dat
 | Net revenue | €379M |
 | Gross margin | 45.35% |
 | Average basket | €162 |
-| Store count | 55 |
+| Store count | 54 + web shop |
 | Loyalty members | 80,000 |
 | SKU count | 620 |
 | Data period | Jan 2024 – Dec 2025 |
